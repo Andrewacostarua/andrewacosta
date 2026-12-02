@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-01T01:51:29",
-  "total_found": 3,
+  "last_run": "2026-12-02T10:46:17",
+  "total_found": 1,
   "firms": [
     {
       "name": "Blackstone (BREP)",
@@ -273,7 +273,7 @@
       "tier": "safety",
       "track": "cm",
       "careers_url": "https://careers.cbre.com/en_US/careers/SearchJobs/",
-      "open_count": 2
+      "open_count": 0
     },
     {
       "name": "Cushman & Wakefield",
@@ -363,40 +363,8 @@
       "url": "https://job-boards.greenhouse.io/tpgcareers/jobs/7804828003",
       "location": "New York - 245 Park Avenue",
       "posted_date": "2026-10-30",
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-02",
       "is_new": false,
-      "chance": null,
-      "salary": null,
-      "bonus": null,
-      "hours": null
-    },
-    {
-      "id": "pw-cbre-capital-marke-299788",
-      "firm": "CBRE Capital Markets",
-      "tier": "safety",
-      "track": "cm",
-      "title": "Estate Management Analyst (Valuation and Tax)",
-      "url": "https://careers.cbre.com/en_US/careers/JobDetail/Estate-Management-Analyst-Valuation-and-Tax/299788",
-      "location": "",
-      "posted_date": "",
-      "first_seen": "2026-12-01",
-      "is_new": false,
-      "chance": null,
-      "salary": null,
-      "bonus": null,
-      "hours": null
-    },
-    {
-      "id": "pw-cbre-capital-marke-307325",
-      "firm": "CBRE Capital Markets",
-      "tier": "safety",
-      "track": "cm",
-      "title": "Stage d'analyste en \u00e9valuation immobili\u00e8re (H/F) - Lille",
-      "url": "https://careers.cbre.com/en_US/careers/JobDetail/Stage-d-analyste-en-valuation-immobili-re-H-F-Lille/307325",
-      "location": "",
-      "posted_date": "",
-      "first_seen": "2026-12-01",
-      "is_new": true,
       "chance": null,
       "salary": null,
       "bonus": null,
