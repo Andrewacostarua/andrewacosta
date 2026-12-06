@@ -29229,3 +29229,142 @@ Call log:
 2026-12-05T20:23:56Z jobs.json written
 2026-12-05T20:23:56Z No new jobs — no email sent
 2026-12-05T20:23:56Z === Run complete in 367s — 1 total, 0 new ===
+2026-12-06T20:18:58Z === Scraper run started ===
+2026-12-06T20:18:58Z Known IDs loaded: 96
+2026-12-06T20:18:58Z Running Greenhouse scrapers...
+2026-12-06T20:18:58Z [greenhouse] Apollo Global Management: 0 match(es)
+2026-12-06T20:18:58Z [greenhouse] TPG Real Estate: 1 match(es)
+2026-12-06T20:18:58Z [greenhouse] ERROR Berkadia (berkadia): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/berkadia/jobs
+2026-12-06T20:18:58Z Running Workday scrapers...
+2026-12-06T20:18:58Z [workday] ERROR BlackRock Real Assets (blackrock): 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs
+2026-12-06T20:18:59Z [workday] ERROR Blue Owl Capital (blueowl): 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/blueowl/jobs
+2026-12-06T20:18:59Z [workday] ERROR LaSalle Investment (jll): 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/lasallecareers/jobs
+2026-12-06T20:18:59Z [workday] ERROR Nuveen Real Estate (tiaa): 429 Client Error: Too Many Requests for url: https://tiaa.wd1.myworkdayjobs.com/wday/cxs/tiaa/Search/jobs
+2026-12-06T20:18:59Z [workday] ERROR JLL Capital Markets (jll): 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs
+2026-12-06T20:18:59Z [workday] ERROR Cushman & Wakefield (cw): 429 Client Error: Too Many Requests for url: https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/External/jobs
+2026-12-06T20:18:59Z [workday] ERROR KeyBank RE (keybank): 429 Client Error: Too Many Requests for url: https://keybank.wd5.myworkdayjobs.com/wday/cxs/keybank/External_Career_Site/jobs
+2026-12-06T20:18:59Z [workday] ERROR Walker & Dunlop (walkerdunlop): 429 Client Error: Too Many Requests for url: https://walkerdunlop.wd1.myworkdayjobs.com/wday/cxs/walkerdunlop/WD/jobs
+2026-12-06T20:18:59Z Running Lever scrapers...
+2026-12-06T20:18:59Z Running Jobvite scrapers...
+2026-12-06T20:18:59Z [jobvite] W. P. Carey: 0 match(es)
+2026-12-06T20:18:59Z Running SmartRecruiters scrapers...
+2026-12-06T20:19:00Z [smartrecruiters] Ares Management: 0 match(es)
+2026-12-06T20:19:00Z Running iCIMS scrapers...
+2026-12-06T20:19:00Z [icims] Related Companies: 0 match(es)
+2026-12-06T20:19:00Z Running Playwright scrapers...
+2026-12-06T20:19:06Z [playwright] Blackstone (BREP): 0 match(es)
+2026-12-06T20:19:14Z [playwright] Brookfield Asset Mgmt: 0 match(es)
+2026-12-06T20:19:20Z [playwright] Goldman Sachs: 0 match(es)
+2026-12-06T20:19:20Z [playwright] Morgan Stanley: blocked/error (bot protection expected) — Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.morganstanley.com/people-opportunities/search
+Call log:
+  - navigating to "https://www.morganstanley.com/people-opportunities/search", waiting until "networkidle"
+
+2026-12-06T20:19:25Z [playwright] Stonepeak: 0 match(es)
+2026-12-06T20:19:29Z [playwright] Pretium Partners: 0 match(es)
+2026-12-06T20:19:33Z [playwright] Bridge Investment Group: 0 match(es)
+2026-12-06T20:19:38Z [playwright] KKR Real Estate: 0 match(es)
+2026-12-06T20:20:08Z [playwright] ERROR Carlyle Group: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.carlyle.com/careers", waiting until "networkidle"
+
+2026-12-06T20:20:17Z [playwright] Digital Realty Trust: 0 match(es)
+2026-12-06T20:20:23Z [playwright] BentallGreenOak: 0 match(es)
+2026-12-06T20:20:53Z [playwright] ERROR Hines: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.hines.com/careers", waiting until "networkidle"
+
+2026-12-06T20:21:03Z [playwright] CBRE Capital Markets: 0 match(es)
+2026-12-06T20:21:08Z [playwright] Wells Fargo RE: 0 match(es)
+2026-12-06T20:21:14Z [playwright] UBS Wealth Management: 0 match(es)
+2026-12-06T20:21:21Z [playwright] State Street (SSGA): 0 match(es)
+2026-12-06T20:21:28Z [playwright] Jefferies: 0 match(es)
+2026-12-06T20:21:33Z [playwright] Starwood Capital: 0 match(es)
+2026-12-06T20:21:37Z [playwright] Cerberus Capital: 0 match(es)
+2026-12-06T20:21:37Z [playwright] ERROR EQT / Exeter RE: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://careers.eqtgroup.com/
+Call log:
+  - navigating to "https://careers.eqtgroup.com/", waiting until "networkidle"
+
+2026-12-06T20:22:07Z [playwright] ERROR Tishman Speyer: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.tishmanspeyer.com/about/careers", waiting until "networkidle"
+
+2026-12-06T20:22:11Z [playwright] Rockpoint Group: 0 match(es)
+2026-12-06T20:22:11Z [playwright] ERROR Dune Real Estate: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.dunerep.com/
+Call log:
+  - navigating to "https://www.dunerep.com/", waiting until "networkidle"
+
+2026-12-06T20:22:16Z [playwright] Harrison Street RE: 0 match(es)
+2026-12-06T20:22:20Z [playwright] Eastdil Secured: 0 match(es)
+2026-12-06T20:22:26Z [playwright] I Squared Capital: 0 match(es)
+2026-12-06T20:22:56Z [playwright] ERROR AEW Capital Mgmt: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.aew.com/about/careers", waiting until "networkidle"
+
+2026-12-06T20:23:01Z [playwright] Clarion Partners: 0 match(es)
+2026-12-06T20:23:06Z [playwright] Heitman: 3 match(es)
+2026-12-06T20:23:10Z [playwright] Walton Street Capital: 0 match(es)
+2026-12-06T20:23:14Z [playwright] TA Realty: 0 match(es)
+2026-12-06T20:23:40Z [playwright] Somera Road: 0 match(es)
+2026-12-06T20:23:46Z [playwright] Marcus & Millichap: 0 match(es)
+2026-12-06T20:23:52Z [playwright] Stifel Financial: 0 match(es)
+2026-12-06T20:23:56Z [playwright] Revantage (Blackstone): 0 match(es)
+2026-12-06T20:24:01Z [playwright] Fidelity Investments: 0 match(es)
+2026-12-06T20:24:01Z Running LinkedIn scrapers...
+2026-12-06T20:24:01Z [linkedin] Goldman Sachs: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:03Z [linkedin] Morgan Stanley: 0 match(es) (saw 10 listings)
+2026-12-06T20:24:04Z [linkedin] Blackstone: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:06Z [linkedin] KKR: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:07Z [linkedin] Apollo Global Management: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:08Z [linkedin] Carlyle Group: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:10Z [linkedin] Brookfield Asset Mgmt: 0 match(es) (saw 2 listings)
+2026-12-06T20:24:11Z [linkedin] BlackRock: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:12Z [linkedin] Stonepeak: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:14Z [linkedin] Ares Management: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:15Z [linkedin] Starwood Capital Group: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:17Z [linkedin] TPG: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:18Z [linkedin] Cerberus Capital Mgmt: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:19Z [linkedin] EQT: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:21Z [linkedin] Tishman Speyer: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:22Z [linkedin] Related Companies: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:23Z [linkedin] Rockpoint Group: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:25Z [linkedin] Pretium Partners: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:26Z [linkedin] Dune Real Estate Partners: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:27Z [linkedin] Harrison Street: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:29Z [linkedin] Eastdil Secured: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:30Z [linkedin] Blue Owl Capital: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:31Z [linkedin] W. P. Carey: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:33Z [linkedin] Digital Realty: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:34Z [linkedin] I Squared Capital: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:35Z [linkedin] AEW Capital Management: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:37Z [linkedin] LaSalle Investment Mgmt: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:38Z [linkedin] BentallGreenOak: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:39Z [linkedin] Clarion Partners: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:41Z [linkedin] Hines: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:42Z [linkedin] Nuveen: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:44Z [linkedin] Bridge Investment Group: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:45Z [linkedin] Heitman: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:46Z [linkedin] Walton Street Capital: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:48Z [linkedin] TA Realty: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:49Z [linkedin] Somera Road: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:50Z [linkedin] Jefferies: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:52Z [linkedin] JLL: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:53Z [linkedin] CBRE: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:54Z [linkedin] Cushman & Wakefield: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:56Z [linkedin] Walker & Dunlop: 0 match(es) (saw 9 listings)
+2026-12-06T20:24:57Z [linkedin] Marcus & Millichap: 0 match(es) (saw 0 listings)
+2026-12-06T20:24:59Z [linkedin] Wells Fargo: 0 match(es) (saw 0 listings)
+2026-12-06T20:25:00Z [linkedin] KeyBank: 0 match(es) (saw 0 listings)
+2026-12-06T20:25:01Z [linkedin] UBS: 0 match(es) (saw 0 listings)
+2026-12-06T20:25:02Z [linkedin] Stifel: 0 match(es) (saw 0 listings)
+2026-12-06T20:25:04Z [linkedin] Revantage: 0 match(es) (saw 0 listings)
+2026-12-06T20:25:05Z [linkedin] Fidelity Investments: 0 match(es) (saw 0 listings)
+2026-12-06T20:25:06Z [linkedin] State Street: 0 match(es) (saw 0 listings)
+2026-12-06T20:25:08Z [linkedin] Berkadia: 0 match(es) (saw 0 listings)
+2026-12-06T20:25:09Z Total matches after dedup: 4
+2026-12-06T20:25:09Z Validating job URLs...
+2026-12-06T20:25:10Z [validate] Removed 3 dead link(s): Heitman, Heitman, Heitman
+2026-12-06T20:25:10Z Total matches after validation: 1
+2026-12-06T20:25:10Z New jobs this run: 0
+2026-12-06T20:25:10Z jobs.json written
+2026-12-06T20:25:10Z No new jobs — no email sent
+2026-12-06T20:25:10Z === Run complete in 371s — 1 total, 0 new ===
