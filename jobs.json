@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-15T10:04:18",
-  "total_found": 1,
+  "last_run": "2026-12-16T05:56:48",
+  "total_found": 2,
   "firms": [
     {
       "name": "Blackstone (BREP)",
@@ -343,7 +343,7 @@
       "tier": "safety",
       "track": "repe",
       "careers_url": "https://careers.statestreet.com/jobs/en-US/search",
-      "open_count": 0
+      "open_count": 1
     },
     {
       "name": "Berkadia",
@@ -363,8 +363,24 @@
       "url": "https://job-boards.greenhouse.io/tpgcareers/jobs/7804828003",
       "location": "New York - 245 Park Avenue",
       "posted_date": "2026-10-30",
-      "first_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
       "is_new": false,
+      "chance": null,
+      "salary": null,
+      "bonus": null,
+      "hours": null
+    },
+    {
+      "id": "pw-state-street-(ssga-Financial-Crimes-Risk-Management-FCRM-Transaction-",
+      "firm": "State Street (SSGA)",
+      "tier": "safety",
+      "track": "repe",
+      "title": "Financial Crimes Risk Management (FCRM) Transaction Monitoring Analyst - Officer",
+      "url": "https://careers.statestreet.com/global/en/job/R-801700/Financial-Crimes-Risk-Management-FCRM-Transaction-Monitoring-Analyst-Officer",
+      "location": "",
+      "posted_date": "",
+      "first_seen": "2026-12-16",
+      "is_new": true,
       "chance": null,
       "salary": null,
       "bonus": null,
