@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-23T19:01:45",
-  "total_found": 2,
+  "last_run": "2026-12-24T18:43:33",
+  "total_found": 1,
   "firms": [
     {
       "name": "Blackstone (BREP)",
@@ -273,7 +273,7 @@
       "tier": "safety",
       "track": "cm",
       "careers_url": "https://careers.cbre.com/en_US/careers/SearchJobs/",
-      "open_count": 1
+      "open_count": 0
     },
     {
       "name": "Cushman & Wakefield",
@@ -363,24 +363,8 @@
       "url": "https://job-boards.greenhouse.io/tpgcareers/jobs/7804828003",
       "location": "New York - 245 Park Avenue",
       "posted_date": "2026-12-16",
-      "first_seen": "2026-12-23",
+      "first_seen": "2026-12-24",
       "is_new": false,
-      "chance": null,
-      "salary": null,
-      "bonus": null,
-      "hours": null
-    },
-    {
-      "id": "pw-cbre-capital-marke-311130",
-      "firm": "CBRE Capital Markets",
-      "tier": "safety",
-      "track": "cm",
-      "title": "Investment Analyst",
-      "url": "https://careers.cbre.com/en_US/careers/JobDetail/Investment-Analyst/311130",
-      "location": "",
-      "posted_date": "",
-      "first_seen": "2026-12-23",
-      "is_new": true,
       "chance": null,
       "salary": null,
       "bonus": null,
