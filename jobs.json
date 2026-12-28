@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-27T18:04:01",
-  "total_found": 3,
+  "last_run": "2026-12-28T22:23:37",
+  "total_found": 1,
   "firms": [
     {
       "name": "Blackstone (BREP)",
@@ -42,7 +42,7 @@
       "tier": "homerun",
       "track": "ib",
       "careers_url": "https://www.goldmansachs.com/careers/search.html",
-      "open_count": 2
+      "open_count": 0
     },
     {
       "name": "Morgan Stanley",
@@ -363,45 +363,11 @@
       "url": "https://job-boards.greenhouse.io/tpgcareers/jobs/7804828003",
       "location": "New York - 245 Park Avenue",
       "posted_date": "2026-12-16",
-      "first_seen": "2026-12-27",
+      "first_seen": "2026-12-28",
       "is_new": false,
       "chance": null,
       "salary": null,
       "bonus": null,
-      "hours": null
-    },
-    {
-      "id": "li-financial-analyst-android-partnerships-at-google-4504664922",
-      "firm": "Goldman Sachs",
-      "tier": "homerun",
-      "track": "ib",
-      "title": "Financial Analyst, Android Partnerships",
-      "url": "https://www.linkedin.com/jobs/view/financial-analyst-android-partnerships-at-google-4504664922",
-      "location": "Mountain View, CA",
-      "posted_date": "2026-12-23",
-      "first_seen": null,
-      "is_new": false,
-      "source": "linkedin",
-      "salary": null,
-      "bonus": null,
-      "chance": null,
-      "hours": null
-    },
-    {
-      "id": "li-financial-analyst-ii-marketing-finance-at-google-4501817002",
-      "firm": "Goldman Sachs",
-      "tier": "homerun",
-      "track": "ib",
-      "title": "Financial Analyst II, Marketing Finance",
-      "url": "https://www.linkedin.com/jobs/view/financial-analyst-ii-marketing-finance-at-google-4501817002",
-      "location": "Mountain View, CA",
-      "posted_date": "2026-12-15",
-      "first_seen": null,
-      "is_new": true,
-      "source": "linkedin",
-      "salary": null,
-      "bonus": null,
-      "chance": null,
       "hours": null
     }
   ]
